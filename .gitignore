@@ -1,0 +1,16 @@
+# CMake build trees
+/build/
+/build-*/
+
+# Julia
+Manifest.toml
+Manifest-v*.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
